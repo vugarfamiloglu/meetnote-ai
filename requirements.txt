@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart
+fpdf2
+cryptography
+faster-whisper

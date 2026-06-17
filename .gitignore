@@ -1,0 +1,26 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# data & secrets
+data/
+.env
+*.vault-key
+
+# frontend
+web/node_modules/
+*.tsbuildinfo
+# note: web/dist IS committed — FastAPI serves it. Rebuild: cd web && npm run build
+
+# os / editor / test artifacts
+*.log
+.DS_Store
+.vscode/
+.idea/
+.playwright-mcp/
+mn-*.png
+page-*.png
+console-*.log
+cookies.txt
